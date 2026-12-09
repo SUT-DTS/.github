@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 阅读通用贡献指南 (CONTRIBUTING)
+    url: https://github.com/SUT-DTS/.github/blob/main/CONTRIBUTING.md
+    about: 提交 Issue 或 PR 前，请先查阅 SUT-DTS 协作与代码规范

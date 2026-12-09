@@ -449,7 +449,6 @@ dji_motor_err_t Dji_motor_data_Init(const uint32_t id, const dji_motor_type_t ty
     * *次强调*：使用 `_ _`。
     * `行内代码`：使用 `` ` ` ``。
     * 引用：使用 `>`。
-    * 书名/文章名：使用 `**_ _**`。
 3. **空格使用**：
     * `` ` ` `` 和 `$ $` 前后**各空一格**（中文标点前后除外）。
     * 中西文字符间、中文与数字间需添加空格。
@@ -474,12 +473,4 @@ dji_motor_err_t Dji_motor_data_Init(const uint32_t id, const dji_motor_type_t ty
 - **权限问题**（没有仓库权限、reviewer 找不到）→ 找 maintainer
 - **规范本身有问题**（某条规则不合理）→ **提 PR 改这份文档**，不需要直接私聊某人
 
-## 附：Maintainer 名单
-
-| 角色 | 姓名 | 负责范围 |
-|---|---|---|
-| Maintainer | | |
-| Maintainer | | |
-| Reviewer | | |
-
-> 任何时刻**至少保留 2 名有合并权限的人**。每年换届时，新 maintainer 必须在上任第一周内被加入这个表格，并实际完成一次合并操作。
+> 任何时刻**至少保留 2 名有合并权限的人**。每年换届时，新 maintainer 必须在上任第一周内被加入 Team，并实际完成一次合并操作。
