@@ -1,0 +1,49 @@
+name: 功能与模块提案 / Feature
+description: 新增功能模块、算法优化或架构重构前，请先提交此 Issue
+title: "[Feat]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        动手写第一行代码前，请先在 Issues 中搜索确认没有重复工作。
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 要解决什么问题
+      description: 描述具体场景（现在的 XX 在 XX 情况下会 XX）
+    validations:
+      required: true
+
+  - type: dropdown
+    id: layer
+    attributes:
+      label: 涉及层级
+      multiple: true
+      options:
+        - Lib_OS (操作系统管理层)
+        - Lib_App (业务逻辑层)
+        - Lib_Mid (中间件与纯 C 库层)
+        - Lib_BSP (板级支持包/驱动层)
+        - 文档 / CI / 仓库配置
+    validations:
+      required: true
+
+  - type: textarea
+    id: files
+    attributes:
+      label: 打算新增或修改哪些文件 / 模块
+    validations:
+      required: false
+
+  - type: dropdown
+    id: hardware
+    attributes:
+      label: 硬件验证条件
+      options:
+        - 有现成硬件，可进行上电验证
+        - 暂无硬件，先提交 Draft PR 仅编译验证
+        - 纯软件算法 / 文档改动，无需硬件验证
+    validations:
+      required: true

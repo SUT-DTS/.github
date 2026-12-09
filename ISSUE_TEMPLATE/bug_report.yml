@@ -1,0 +1,64 @@
+name: Bug 反馈与修正 / Bug Report and fix
+description: 代码错误、编译报错或实车运行异常
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: 我已经检查过 Issues 或在其中搜索过，没有其他人提出相同的问题
+          required: false
+        - label: 我现在手上有硬件可以立刻验证，或者我的改动不涉及硬件代码
+          required: false
+
+  - type: textarea
+    id: phenomenon
+    attributes:
+      label: 问题现象与复现步骤
+      description: 清晰描述在什么操作下出现了什么异常
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+      description: 描述正常情况下应该出现的现象
+    validations:
+      required: true
+
+  - type: dropdown
+    id: layer
+    attributes:
+      label: 涉及层级
+      multiple: true
+      options:
+        - Lib_OS (操作系统管理层)
+        - Lib_App (业务逻辑层)
+        - Lib_Mid (中间件与纯 C 库层)
+        - Lib_BSP (板级支持包/驱动层)
+        - 构建系统 / CI
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: 硬件与环境信息
+      placeholder: |
+        - 主控型号 / 外设：例如 STM32F407IGH6 + GM6020
+        - 分支或 Commit Hash：例如 main (a1b2c3d)
+        - 编译器 / 工具链：例如 arm-none-eabi-gcc 13.2
+    validations:
+      required: false
+
+  - type: textarea
+    id: others
+    attributes:
+      label: 还有别的吗？
+      description: |
+        任何能对你所遇到的问题有更多了解的东西
+    validations:
+      required: false
